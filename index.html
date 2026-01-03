@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anderson Viagem e Turismo - Links Rápidos</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-image: url('https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?ixlib=rb-4.0.3&auto=format&fit=crop&w=2021&q=80');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+        .btn-hover {
+            transition: all 0.3s ease;
+        }
+        .btn-hover:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+        }
+    </style>
+</head>
+<body class="min-h-screen flex items-center justify-center p-4">
+
+    <!-- Overlay escuro para melhorar leitura sobre a imagem de fundo -->
+    <div class="fixed inset-0 bg-black/40 z-0"></div>
+
+    <!-- Conteúdo Principal -->
+    <main class="relative z-10 w-full max-w-md">
+        
+        <div class="glass-panel rounded-2xl shadow-2xl overflow-hidden">
+            
+            <!-- Cabeçalho -->
+            <div class="bg-blue-900 p-6 text-center text-white relative overflow-hidden">
+                <div class="absolute top-0 left-0 w-full h-full opacity-20 bg-[url('https://www.transparenttextures.com/patterns/world-map.png')]"></div>
+                
+                <div class="relative z-10 flex flex-col items-center">
+                    <!-- Logo atualizada -->
+                    <img src="FB_IMG_1741359308818.jpg" alt="Anderson Viagem e Turismo" 
+                         class="w-28 h-28 rounded-full object-cover border-4 border-white shadow-lg mb-4 bg-white"
+                         onerror="this.src='https://ui-avatars.com/api/?name=AV&background=fff&color=1e3a8a&size=128'">
+                    
+                    <h1 class="text-2xl font-bold leading-tight">Anderson</h1>
+                    <p class="text-blue-200 text-sm font-light tracking-widest uppercase mt-1">Viagem e Turismo</p>
+                </div>
+            </div>
+
+            <!-- Lista de Links -->
+            <div class="p-8 space-y-4">
+                
+                <!-- Landing Page -->
+                <a href="https://www.andersonviagemeturismo.com.br/" target="_blank" class="group block w-full bg-white border border-gray-200 hover:border-blue-500 rounded-xl p-4 flex items-center btn-hover text-gray-700 hover:text-blue-600">
+                    <div class="bg-blue-100 text-blue-600 w-12 h-12 rounded-lg flex items-center justify-center text-xl mr-4 group-hover:bg-blue-600 group-hover:text-white transition-colors">
+                        <i class="fa-solid fa-earth-americas"></i>
+                    </div>
+                    <div class="flex-1">
+                        <h3 class="font-bold">Landing Page</h3>
+                        <p class="text-xs text-gray-500">Site Oficial</p>
+                    </div>
+                    <i class="fa-solid fa-arrow-up-right-from-square text-gray-300 group-hover:text-blue-500"></i>
+                </a>
+
+                <!-- Admin Landing Page -->
+                <a href="https://godofin.github.io/anderson-formulario-cadastro/" target="_blank" class="group block w-full bg-white border border-gray-200 hover:border-purple-500 rounded-xl p-4 flex items-center btn-hover text-gray-700 hover:text-purple-600">
+                    <div class="bg-purple-100 text-purple-600 w-12 h-12 rounded-lg flex items-center justify-center text-xl mr-4 group-hover:bg-purple-600 group-hover:text-white transition-colors">
+                        <i class="fa-solid fa-user-gear"></i>
+                    </div>
+                    <div class="flex-1">
+                        <h3 class="font-bold">Admin Page</h3>
+                        <p class="text-xs text-gray-500">Formulário de Cadastro</p>
+                    </div>
+                    <i class="fa-solid fa-arrow-up-right-from-square text-gray-300 group-hover:text-purple-500"></i>
+                </a>
+
+                <!-- Loja -->
+                <a href="https://www.andersonviagemeturismo.com.br/" target="_blank" class="group block w-full bg-white border border-gray-200 hover:border-emerald-500 rounded-xl p-4 flex items-center btn-hover text-gray-700 hover:text-emerald-600">
+                    <div class="bg-emerald-100 text-emerald-600 w-12 h-12 rounded-lg flex items-center justify-center text-xl mr-4 group-hover:bg-emerald-600 group-hover:text-white transition-colors">
+                        <i class="fa-solid fa-cart-shopping"></i>
+                    </div>
+                    <div class="flex-1">
+                        <h3 class="font-bold">Loja Online</h3>
+                        <p class="text-xs text-gray-500">Pacotes e Ofertas</p>
+                    </div>
+                    <i class="fa-solid fa-arrow-up-right-from-square text-gray-300 group-hover:text-emerald-600"></i>
+                </a>
+
+                <!-- Instagram -->
+                <a href="https://www.instagram.com/andersonviagemeturismo/" target="_blank" class="group block w-full bg-white border border-gray-200 hover:border-pink-500 rounded-xl p-4 flex items-center btn-hover text-gray-700 hover:text-pink-600">
+                    <div class="bg-pink-100 text-pink-600 w-12 h-12 rounded-lg flex items-center justify-center text-xl mr-4 group-hover:bg-pink-600 group-hover:text-white transition-colors">
+                        <i class="fa-brands fa-instagram"></i>
+                    </div>
+                    <div class="flex-1">
+                        <h3 class="font-bold">Instagram</h3>
+                        <p class="text-xs text-gray-500">@andersonviagemeturismo</p>
+                    </div>
+                    <i class="fa-solid fa-arrow-up-right-from-square text-gray-300 group-hover:text-pink-600"></i>
+                </a>
+
+            </div>
+
+            <!-- Rodapé -->
+            <div class="bg-gray-50 p-4 text-center border-t border-gray-100">
+                <p class="text-xs text-gray-400">
+                    &copy; 2026 Anderson Viagem e Turismo
+                </p>
+            </div>
+        </div>
+
+    </main>
+
+</body>
+</html>
